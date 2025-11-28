@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 70%;
+            background: #fff;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #999;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        h2 {
+            color: #444;
+            margin-top: 30px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 16px;
+            margin: 8px 0;
+        }
+
+        a {
+            color: #0077cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .btn {
+            margin: 20px auto;
+            display: block;
+            background: #0077ff;
+            padding: 10px 20px;
+            border: none;
+            color: #fff;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #005fcc;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- TÍTULO COM O NOME -->
+        <h1 id="tituloNome">Luiza Souza de Andrade</h1>
+
+        <!-- DADOS PESSOAIS -->
+        <h2>Dados Pessoais</h2>
+        <p><strong>Telefone:</strong> (81) 8556-6273</p>
+        <p><strong>Email:</strong> luizasouzaandrade09@gmail.com</p>
+        <p><strong>LinkedIn:</strong> <a href="#" target="_blank">https://www.linkedin.com/in/luiza-souza-17382b32a/</a></p>
+
+        <!-- FORMAÇÃO & CURSOS -->
+        <h2>Formação / Cursos</h2>
+        <p><strong>FORMAÇÃO:</strong> mediotec senac desenvolvimento de sistemas– 2025</p>
+        <p><strong>Curso 1:</strong> cisco ciber segurança– 2024</p>
+        
+
+       
+    </div>
+
+
+
+</body>
+</html>
